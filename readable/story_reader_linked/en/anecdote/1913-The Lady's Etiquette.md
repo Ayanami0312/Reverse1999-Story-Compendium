@@ -1370,12 +1370,6 @@ Sotheby can hear her heartbeat in her chest.
 
 **Sotheby:** B-Bodyguard!
 
-***
-
-COMBAT:
-
-***
-
 **Sotheby:** Wow, I won? I really won! All by myself!
 
 **Sotheby:** Hmph! Nobody can make Sotheby the Great Potion Alchemist surrender!
@@ -1667,12 +1661,6 @@ The room bursts into laughter.
 **Elderly Woman:** We prefer the term "dogs" for those fools at Sizemore Road.
 
 The elderly woman raises her rifle, aiming the dark barrel of the 7.62mm caliber gun directly at Sotheby.
-
-***
-
-COMBAT:
-
-***
 
 Stay calm ... Sotheby, stay calm ...
 
@@ -2347,6 +2335,24 @@ Cristallo takes it and puts it in her mouth.
 **Sotheby:** Yes.
 
 **Cristallo:** It's sweet.
+
+> The Lady's Code of Conduct: Revised Edition Chapter 6 ...
+
+> If one is to fail in the aforementioned etiquette, it is of no matter.
+
+> Because there is one etiquette that makes all others pale in comparison.
+
+> One that is learned the moment one is born.
+
+> The Lady's Code of Conduct: Revised Edition, Chapter 6: Caring for Others
+
+> One must care for others, in joy or sorrow, misunderstanding or anger.
+
+> Indeed, one must never stop caring for those around oneself.
+
+> Although love cannot save us from the fate of death ...
+
+> It can allow us to imagine an eternal kingdom—a place without loneliness.
 
 **APPLe:** Well, well, it seems our story has come to an end. But this is just one of many stories of our little lady making new friends.
 

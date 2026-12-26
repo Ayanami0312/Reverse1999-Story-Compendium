@@ -104,12 +104,6 @@ A thunderous roar tears the boundary between sea and sky apart.
 
 **Vertin:** They're coming aboard. Get ready for a fight!
 
-***
-
-COMBAT:
-
-***
-
 \*pant\* Is everyone still aboard? You alright, Mr. APPLe?
 
 We're fine, Captain. Everything's shipshape.
@@ -810,12 +804,6 @@ Regulus's voice comes out taut.
 
 **APPLe:** Careful, Captain!
 
-***
-
-COMBAT:
-
-***
-
 **APPLe:** Captain?
 
 **APPLe:** Ms. Sonetto? Ms. Vertin?
@@ -1098,12 +1086,6 @@ The ground trembles in rapid pulses as the chaotic stampede draws closer. Then, 
 **Narcissus:** This-This is an outrage. I won't let you touch them, Hedone, not even a hair on their heads!
 
 She spreads her arms wide, trembling as she stands before her chosen champions.
-
-***
-
-COMBAT:
-
-***
 
 **Narcissus:** We-We did it! Unbelievable! You really must be the promised heroes!
 
@@ -1670,12 +1652,6 @@ Parting the leaves veiling the path ahead, they find their destination at last.
 
 **Narcissus:** Right, I-I forgot about them. Hedone never lets outsiders near this place.
 
-***
-
-COMBAT:
-
-***
-
 The wings stirring in the dark scatter and vanish.
 
 **Vertin:** —!
@@ -2180,10 +2156,16 @@ The messenger extends a welcoming hand toward the passing heroes.
 
 **Staff I：** We're discussing this as if we actually had holidays.
 
-**Staff II：** Perhaps we could arrange an impromptu one for the whole tea. It would prove an excellent test of just how flexible management really is.
+**Staff II：** Perhaps we could arrange an impromptu one for the whole team. It would prove an excellent test of just how flexible management really is.
 
 **Staff I：** Haha! Good one. Anyway, work calls. Got some cultures to monitor.
 
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+**Staff II：** Perhaps we could arrange an impromptu one for the whole tea.
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -2476,8 +2458,14 @@ The messenger eyes the cards scattered across the bar, scratching his head throu
 
 Ephaistonos Temple Work Log
 
-■/■ ... Seventeen days remain before Lady Hedone's prophetic ritual. We have laid in plenty of wine and goblets. What an exhausting business, with so many casks! The golden goblets are no trouble. Lady Hedone's treasury contains everything one could need, though they must all be inventoried and put in order ... ■/■ ... Nine days remain before the ritual. We were supposed to have the necessary snake and bird ready, yet today they presented me with ... a seagull! We can't even stop it from flying toward the food! Gods above, I must find an eagle before the ritual begins ... ■/■ ... Five days remain before the ritual. There is still so much to prepare, and the Prophet is still distracted with helping people interpret their oracles? I imagine most of them concern personal matters such as "Know your limits" and "Follow your heart." I understand that an oracle is a rare gift, and that life's great turns—good deeds rewarded, victory in the Games, escape from danger and the like—are indeed worthy of interpretation. But should the prophecy concerning the island's future and the fate of everyone upon it not take precedence ...? What if something goes wrong with the ritual and we cannot foresee the future, or worse, we bring disaster upon ourselves?! Of course, I am not criticizing the Prophet for spending time interpreting people's oracles. I only hope the ritual proceeds without incident ... A different hand continues the entry: Give yourself a rest, Delino. Even the Prophet isn't half as nervous as you are! Why not come to the bar with us tonight and play a few rounds of pinochle to calm your mind?
+■/■ ... Seventeen days remain before Lady Hedone's prophetic ritual. We have laid in plenty of wine and goblets. What an exhausting business, with so many casks! The golden goblets are no trouble. Lady Hedone's treasury contains everything one could need, though they must all be inventoried and put in order ... ■/■ ... Nine days remain before the ritual. We were supposed to have the necessary snake and bird ready, yet today they presented me with ... a seagull! We can't even stop it from flying toward the food! Gods above, I must find an eagle before the ritual begins ... ■/■ ... Five days remain before the ritual. There is still so much to prepare, and the Prophet is still distracted with helping people interpret their oracles? I imagine most of them concern personal matters such as "Know your limits" and "Follow your heart." I understand that an oracle is a rare gift, and that life's great turns—good deeds rewarded, victory in the Games, escape from danger and the like—are indeed worthy of interpretation. But should the prophecy concerning the island's future and the fate of everyone upon it not take precedent ...? What if something goes wrong with the ritual and we cannot foresee the future, or worse, we bring disaster upon ourselves?! Of course, I am not criticizing the Prophet for spending time interpreting people's oracles. I only hope the ritual proceeds without incident ... A different hand continues the entry: Give yourself a rest, Delino. Even the Prophet isn't half as nervous as you are! Why not come to the bar with us tonight and play a few rounds of pinochle to calm your mind?
 
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+But should the prophecy concerning the island's future and the fate of everyone upon it not take precedence ...?
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -2635,12 +2623,6 @@ Hedone gives a little wave and turns to go, leaving the team in a transmogrified
 **Regulus:** Hate to say it, but she's got a point.
 
 **Regulus:** We'd be sunk for sure if we got stuck out there in our regular togs.
-
-***
-
-**GAMEPLAY**
-
-***
 
 **Sonetto:** Timekeeper, I think we're needed at the platform.
 
@@ -3364,12 +3346,6 @@ Sonetto notices the small dorsal fin in front of her trembling. She looks up, fi
 **Delphyne II:** \*warning squeak\*
 
 **Sonetto:** Be careful, Timekeeper. Something's coming.
-
-***
-
-COMBAT:
-
-***
 
 Timekeeper, those are ... I think we have some more friends!
 
@@ -4276,12 +4252,6 @@ There's no trace of Hedone's direction from the surface. Yet with the Delphyne's
 
 **Vertin:** ...!
 
-***
-
-COMBAT:
-
-***
-
 **ONiON:** Vertin has defeated the wild Scyllas and successfully entered the next stage of the course.
 
 **ONiON:** To continue our coverage, we now turn to our eyes in the sky.
@@ -4596,12 +4566,6 @@ The terrifying beast wakes at last, stirring earth and fire around them.
 
 **Hedone:** All will be over soon.
 
-***
-
-COMBAT:
-
-***
-
 Struggling desperately, Typhon flees into the volcano's depths.
 
 **Hedone:** ARRGGHHH!
@@ -4836,12 +4800,6 @@ The beast, reborn from death, tears through solid rock and lets out a deafening 
 She reaches out one hand and slides her arm ring off the other.
 
 **Vertin:** I look forward to it, Lady Hedone.
-
-***
-
-COMBAT:
-
-***
 
 Heh! So, it's learned a trick or two—cladding itself in stone.
 

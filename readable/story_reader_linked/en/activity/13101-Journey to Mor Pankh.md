@@ -336,12 +336,6 @@ He lets go because of the pain. The little thief breaks free and quickly slips i
 
 **Matilda:** He's gotten away. My, my, my pendulum! He had my pendulum. Stop! You!
 
-***
-
-COMBAT:
-
-***
-
 Hey! Hold there, you little terror!
 
 Oh boy ... Hey! Slow down! You'll get yourself hurt!
@@ -1111,12 +1105,6 @@ Following the slight noise, every eye turns to the girl lying on the ground.
 
 **Matilda:** Oh! Hurry up. Get yourself together! Think what you have learned and practiced in the past!
 
-***
-
-COMBAT:
-
-***
-
 Hm...? I think I just harkened to the Azure Commandment.
 
 They seem to be whispering... that the stars are all at my command.
@@ -1126,8 +1114,6 @@ The Azure Commandment can be found in some stages. Follow the commandment to cal
 You've attained the Azure Commandment and summoned the Stellar Powers. You can now enter the Meditator's Realm and enjoy its special effects.
 
 Phew... Looks like this power won't last too long. No matter... At least it'll solve my immediate problem.
-
-Long press to view its effects
 
 ***
 <!-- reader-body:end -->
@@ -1226,12 +1212,6 @@ Kaalaa Baunaa sounds a bit confused.
 **Kaalaa Baunaa:** They look ... real?
 
 **Matilda:** Careful! Watch out! They are coming again! Move!
-
-***
-
-COMBAT:
-
-***
 
 **Kaalaa Baunaa:** \*coughs\* Are you alright?
 
@@ -2375,12 +2355,6 @@ As Kanjira looks up, the first thing that comes to her tearful, blurry sight is 
 **Matilda:** Humph, you dirty, filthy, less-than-elegant mugs! Matilda won't even sweat bringing you down!
 
 **Matilda:** May the peace be with us!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -2782,12 +2756,6 @@ And now "the girl" is irritated by the intrusion.
 
 **Kaalaa Baunaa:** It's time to face the illusion from the past.
 
-***
-
-COMBAT:
-
-***
-
 What are you doing here? Get out!
 
 Hmm ... I was small and weak at 12, but I never hesitated to throw a punch, did I?
@@ -2869,11 +2837,15 @@ She looks up at the almost endless stairs.
 
 Stargazing Today
 
+> **Action：** Start
+
 ### Trail · Venus shines. Thoughts flow easily from your lips into your pen. The wellspring of Creation shall gush unabated.
 
 - Element：`13101021`
 
 Stargazing Today
+
+> **Action：** Start
 
 ### Trail · Jupiter falls silent. Light a lamp in your attic and allow your boundless imagination to wander.
 
@@ -2881,17 +2853,23 @@ Stargazing Today
 
 Stargazing Today
 
+> **Action：** Start
+
 ### Trail · Mercury is in retrograde. A projector that plays on its own, the predictions that issue forth uninvited. Any desire for reticence must be stymied.
 
 - Element：`13101041`
 
 Stargazing Today
 
+> **Action：** Start
+
 ### Trail · The Moon hangs high in the sky, the Sun in its thrall. Heaven and Earth have joined hands again, as they did when the world was born.
 
 - Element：`13101051`
 
 Stargazing Today
+
+> **Action：** Start
 
 ### Trail · The Other Mountain Boulder
 
@@ -3276,12 +3254,6 @@ It is predictable that there will be a long-term battle outside the stone door e
 Shamane turns around and rubs his hands, feeling a bit uneasy.
 
 **Shamane:** Watch out for the things I knock off. I didn't do it on purpose!
-
-***
-
-COMBAT:      …
-
-***
 <!-- reader-body:end -->
 
 
@@ -3434,12 +3406,6 @@ Matilda opens the door and urges them to get in.
 **Shamane:** We need to find the quickest way to do it and avoid all the enemies on the way.
 
 **Shamane:** Hey, relax. We can't run away from them—we will just run over them!
-
-***
-
-COMBAT:      …
-
-***
 
 The Palahas live near the village entrance. The fastest way there … Oh! And Auntie Sitar! She lives at …
 
@@ -4027,12 +3993,6 @@ A huge Shiva statue rises with the loud rumble.
 
 **Shamane:** \*sighs\* Great Shiva, I hope your fists feel as light and crispy as pani puri when they land on my body!
 
-***
-
-COMBAT:
-
-***
-
 **Kaalaa Baunaa:** \*pants\* That's tough.
 
 **Shamane:** Hey, look over there!
@@ -4154,12 +4114,6 @@ Instead, the space opens up, unfolding before them like the vast universe. Nebul
 Kumar stands in the void, like standing in the middle of a grand stage.
 
 **Kumar:** I will never let anyone set their hands on it!
-
-***
-
-COMBAT:
-
-***
 <!-- reader-body:end -->
 
 
@@ -4380,12 +4334,6 @@ Kaalaa Baunna's lips quietly move, but none of those words come out.
 They are not enemies. At least for now, this is not a confrontation.
 
 **Kaalaa Baunaa:** ... or destroy yourself.
-
-***
-
-COMBAT:
-
-***
 
 Those five giant spheres … Are they … ?
 

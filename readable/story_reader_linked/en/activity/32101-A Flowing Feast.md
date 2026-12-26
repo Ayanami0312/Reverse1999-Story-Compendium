@@ -545,6 +545,9 @@ Pretend, for now, that you are still yourself.
 
 - Element：`3210502`
 
+<details>
+<summary>Show matching choices and responses · 3210302</summary>
+
 A masquerade ball is taking place in Montmartre. It lacks a clear theme, but a mask is required for entry. So you pick up:
 
 - **Choice：** A polished silver mask with a polite smile
@@ -561,6 +564,8 @@ A masquerade ball is taking place in Montmartre. It lacks a clear theme, but a m
 
 - **Choice：** A lifelike paper mask painted to match your face
   - Pretend, for now, that you are still yourself.
+
+</details>
 
 
 ---
@@ -698,12 +703,6 @@ But her silence seems to be taken another way.
 **Agitated Driver:** I see. You've sided with the Bourbons, haven't you? You're another one of the king's stooges!
 
 **Agitated Driver:** The Sun of Austerlitz calls to me. I will not be stopped!
-
-***
-
-COMBAT:
-
-***
 
 Vive L'Empereur! The free men of Paris will never be defeated by the likes of you!
 
@@ -888,6 +887,9 @@ There must be a deeper metaphor.
 
 - Element：`3210506`
 
+<details>
+<summary>Show matching choices and responses · 3210306</summary>
+
 Before a shop window on the Champs-Élysées, you stop for a long time, so long you don't notice the sky changing. What you're staring at is:
 
 - **Choice：** A Klein-blue gown flowing with black liquid.
@@ -904,6 +906,8 @@ Before a shop window on the Champs-Élysées, you stop for a long time, so long 
 
 - **Choice：** An astronomical clock with its hands reversed.
   - There must be a deeper metaphor.
+
+</details>
 
 
 ---
@@ -1139,7 +1143,7 @@ Her friend drifts off to sleep, wandering into some dream not yet connected to A
 **Brume:** Just as she had foreseen all that came afterward.
 <!-- reader-body:end -->
 
-### Trail · \<i\>Arcanist Observer Journal\</i\>
+### Trail · <em>Arcanist Observer Journal</em>
 
 - Element：`3210101`
 
@@ -1206,12 +1210,6 @@ Following the dragon's upward gaze, she spots a few faint, translucent figures w
 **Adèle:** Sprites. Of course. Where else would they be, if not in a diviner's parlor?
 
 **Adèle:** Let me be clear. I don't care what kind of mischief you're up to in here. Just don't let it involve me!
-
-***
-
-COMBAT:
-
-***
 
 The sprites shriek, batting at the harmless flames licking their bodies. Even if they can't be burned, the fright is real enough.
 
@@ -1585,12 +1583,6 @@ What's left of their human parts peels away, and a ghostly fire drifts upward ar
 
 **???:** \*roar\*
 
-***
-
-COMBAT:
-
-***
-
 \*bang\*
 
 **Adèle:** Damn it, the car—it's still in the alley! Célia, stay close!
@@ -1815,6 +1807,13 @@ Midnight Whimper
 
 A hotel security guard says he often hears a woman's sorrowful voice during his nightly rounds. But whenever he investigates, he finds no trace of anyone hiding in the hallways or rooms.
 
+<details>
+<summary>Investigation notes</summary>
+
+1. It may be a rare kind of Awakened. Mass screening of objects is not recommended unless it makes a sound it shouldn't right in front of you.
+
+</details>
+
 
 
 ---
@@ -1882,12 +1881,6 @@ Her dragon climbs up the seatback and leaps onto Adèle's shoulder.
 Under the flame's glare, the beast's fangs rip through the man's human shell.
 
 **"Vincent":** ...!
-
-***
-
-COMBAT:
-
-***
 
 The beast that once was "Vincent" leaps out the window, his twisted form swallowed up by the abyssal night.
 
@@ -1984,6 +1977,13 @@ Exotic Mask
 
 A homeless man claims he saw someone in a blind alley wearing a crab mask. The person appeared well-dressed, not like someone living on the streets. The animated expression on the mask could change, as though the shell itself were the person's real face.
 
+<details>
+<summary>Investigation notes</summary>
+
+2. New information about this person can still be gathered. Someone who hides their tracks will not make themselves stand out, unless what they wear on their face is the more essential part of them.
+
+</details>
+
 
 ### Trail · Voices in Debate
 
@@ -2013,6 +2013,9 @@ So what are we even chasing.
 
 - Element：`3210505`
 
+<details>
+<summary>Show matching choices and responses · 3210305</summary>
+
 You're just about to enjoy your Mont Blanc and a rich cup of coffee when the argument at the next table gets louder. They're bothering you, sure, but one person's view does strike you as the more reasonable one:
 
 - **Choice：** "Those who withdraw from society are running from their responsibilities."
@@ -2029,6 +2032,8 @@ You're just about to enjoy your Mont Blanc and a rich cup of coffee when the arg
 
 - **Choice：** "One must realize they were whole from the very beginning."
   - So what are we even chasing.
+
+</details>
 
 
 ---
@@ -2706,6 +2711,9 @@ The most complete, most flawless pattern.
 
 - Element：`3210504`
 
+<details>
+<summary>Show matching choices and responses · 3210304</summary>
+
 A kind friend sends you a fortune-telling postcard, saying the pattern on the back reveals your fate for the week. You flip it over and see:
 
 - **Choice：** Soft, winding curves.
@@ -2722,6 +2730,8 @@ A kind friend sends you a fortune-telling postcard, saying the pattern on the ba
 
 - **Choice：** A full circle.
   - The most complete, most flawless pattern.
+
+</details>
 
 
 ---
@@ -2914,12 +2924,6 @@ A damp, metallic breath brushes her neck.
 
 **Beast of Gévaudan:** ...!
 
-***
-
-COMBAT:
-
-***
-
 **Beryl:** Stay close to me.
 
 Adèle reacts instantly, pulling back with Beryl's tug, raising her arm.
@@ -3052,6 +3056,9 @@ Maybe the gods have lost their minds.
 
 - Element：`3210503`
 
+<details>
+<summary>Show matching choices and responses · 3210303</summary>
+
 Chants from marches and protests echo through the streets. You begin thinking about the roots of this era's unrest. Those surges of fear, anxiety, and anger—perhaps they come from:
 
 - **Choice：** The collapse of morals and the decay of the human heart.
@@ -3068,6 +3075,8 @@ Chants from marches and protests echo through the streets. You begin thinking ab
 
 - **Choice：** A world out of order and a universe out of balance.
   - Maybe the gods have lost their minds.
+
+</details>
 
 
 ---
@@ -3258,12 +3267,6 @@ At the end of the tomb's darkness, she spies the same fur that had haunted her d
 
 The furry shadow screams and darts away, its cry louder than her gasp.
 
-***
-
-COMBAT:
-
-***
-
 **Professor Roseau:** Please, miss, those were simply ordinary Critters, not mythological beasts. I'm afraid my verdict stands. What you need is rest, my dear.
 
 The man shakes his head in regret, casting an apologetic glance toward Beryl.
@@ -3318,6 +3321,13 @@ The light behind her fades, and with it the shouting of the professor.
 Riverbank Lights
 
 A boatman on the Seine says he saw unusual blue flames near the riverbank one night. They disappeared when he got closer. He insists he's never seen will-o'-the-wisps in all his twenty years on the river.
+
+<details>
+<summary>Investigation notes</summary>
+
+3. After a vote by the Foundation's Paris field team, most members concluded that this phenomenon holds no investigative value. Only a historian remarked that when ancient Romans mentioned the Styx, they often associated it with fire. We consider the connection far-fetched.
+
+</details>
 
 
 
@@ -3474,12 +3484,6 @@ The beast lets out a mournful cry. But the professor ignores it as he turns towa
 **Professor Roseau:** Perhaps then, the final experiment must fall to you, Célia, my brightest student.
 
 **Célia:** ...!!
-
-***
-
-COMBAT:
-
-***
 
 Professor Roseau ... what have you done?!
 
@@ -4092,6 +4096,13 @@ Elephant in the Dream
 
 Many mothers report that their children, scared and screaming, run back to them when playing in the park, only to have severe nightmares afterward. Each dream begins the same way: with a blurry image of a toy elephant.
 
+<details>
+<summary>Investigation notes</summary>
+
+4. More concrete eyewitness evidence is required. Dream accounts will not be accepted, though if people dream of the same thing, they may well have seen the same thing.
+
+</details>
+
 
 
 ---
@@ -4303,12 +4314,6 @@ A demure and polite voice in the corner interrupts their debate.
 Her right hand moves on its own, splashing the wine across her face before she can stop it.
 
 **"Félicienne":** Uggh! Adèle, you insolent ...!
-
-***
-
-COMBAT:
-
-***
 
 Must you crash the party in such a barbaric fashion, Adèle?
 
@@ -5282,12 +5287,6 @@ Félicienne's anger only grows, her left hand clutching the diamond tighter stil
 
 **Adèle:** Now let's see if fire can separate true from false, Félicienne!
 
-***
-
-COMBAT:
-
-***
-
 How utterly stubborn can you be?!
 
 This false era is ending. If you intend to continue to exist in the one to come, you must surrender your body to me!
@@ -5322,6 +5321,13 @@ Took you long enough.
 A Stroke of Genius
 
 A painter sketching in a square remembers reaching a point where his artwork was "stuck in a bottleneck." That's when a "young person with a uniquely inspired touch" helped him finish it. The piece, with its "exquisite cubist composition," now "shines with the light of a new-age Muse." The painter believes this must be the work of "some magnificent god of art" who manifested to guide him.
+
+<details>
+<summary>Investigation notes</summary>
+
+5. In Paris, do not report matters that involve artists.
+
+</details>
 
 
 
@@ -5468,12 +5474,6 @@ She doesn't look back at Célia. Those anxious eyes burn hotter than any flame o
 The shell of "Félicienne" peels away completely, and without warning, a massive shadow takes form at the tip of the Eiffel Tower.
 
 **"Félicienne":** I won't let you get away!
-
-***
-
-COMBAT:
-
-***
 
 Do you really believe you can escape this? Escape me?
 
@@ -6191,6 +6191,13 @@ Whale Song on Land
 
 A report from a special investigator mentions that her sound measurement equipment picked up steady infrasound at the Champ de Mars. The frequency and rhythm matched the calls of a whale—something impossible to hear in Paris. She tried to track the source but couldn't find it.
 
+<details>
+<summary>Investigation notes</summary>
+
+6. Contact the Foundation's Europe HQ immediately, as this may be an important lead. Apply for higher intel clearance as well. We cannot remain blind to a possible containment target ...
+
+</details>
+
 
 
 ---
@@ -6466,6 +6473,9 @@ Yes. A book that questions the nature of the world.
 
 - Element：`3210501`
 
+<details>
+<summary>Show matching choices and responses · 3210301</summary>
+
 In an old bookstore on Rue Saint-Honoré, a faded book draws your attention. Its contents are exactly what you want to understand. You brush your fingers once more across the gold-stamped title.
 
 - **Choice：** Salon Etiquette—Written by a Court Attendant
@@ -6482,6 +6492,8 @@ In an old bookstore on Rue Saint-Honoré, a faded book draws your attention. Its
 
 - **Choice：** Elements of Geometry
   - Yes. A book that questions the nature of the world.
+
+</details>
 
 
 ---
@@ -6820,6 +6832,70 @@ She must have foreseen this moment before. The clean lines of the dark marble fl
 **Brume：** None. I'm certain.
 
 
+
+---
+
+### Investigation results
+
+<details>
+<summary>The Self You Portray</summary>
+
+The entire history of humankind lives inside the human mind—what we call "racial memory." Over time, these shared memories condense into four "archetypes." Through their imagery and expression comes the "collective unconscious."
+
+According to your assessment, your inner core resonates most strongly with the Persona.
+
+You adapt to every era.
+
+Decorum and social instinct are your tools; only the citadel of order can hold back the collapse of chaos, can't it? Even though relying on crumbling structures is risky, there is always another social role waiting to take you in for a while. Layer upon layer of masks—you don't mind being the hero or the clown, the sage or the fool. You are you, and you are the multitude.
+
+Remember: a masked person gains an identity but loses their own face.
+
+</details>
+
+<details>
+<summary>The Self You Fear</summary>
+
+The entire history of humankind lives inside the human mind—what we call "racial memory." Over time, these shared memories condense into four "archetypes." Through their imagery and expression comes the "collective unconscious."
+
+According to your assessment, your inner core resonates most strongly with the Shadow.
+
+You tear apart every era.
+
+You believe truth lies beyond reason—found in dreams, madness, and primal impulse. A decaying age suits this tendency well; after the necessary destruction, everything will be reborn. It's dangerous, but worth it. You feel summoned by something older and greater. You are you, and you are the world's inverse.
+
+Remember: the undercurrent is the source of motion, and also the abyss that devours.
+
+</details>
+
+<details>
+<summary>The Self You Complete</summary>
+
+The entire history of humankind lives inside the human mind—what we call "racial memory." Over time, these shared memories condense into four "archetypes." Through their imagery and expression comes the "collective unconscious."
+
+According to your assessment, your inner core resonates most strongly with the Anima and Animus.
+
+You complete every era.
+
+Conflict comes from divided souls—how could they not struggle? The damaged, the incomplete, are always calling out for what they lack. Something must be missing, so you search for the other part of yourself among humankind. Somewhere out there, a perfectly whole ideal waits to be confirmed. You are you, and you are your missing half.
+
+Remember: projection creates imagination, and imagination always leads to disappointment.
+
+</details>
+
+<details>
+<summary>The Self You Unify</summary>
+
+The entire history of humankind lives within the human mind—what we call "racial memory." Over time, these shared memories condense into four "archetypes." Through their imagery and expression arises the "collective unconscious."
+
+According to your assessment, your inner core resonates most deeply with the Self.
+
+You are every era.
+
+To pursue the center and totality of the personality is to pursue the Self. No matter how turbulent the world becomes, you yearn for a higher-dimensional, more primordial, more eternal order. Inner harmony and cosmic harmony are, in truth, the same thing. To reach that place, anything may be carried out—or abandoned. You are you, and you are the sum of all ages.
+
+Remember: transcendence in higher dimensions often demands sacrifice in lower ones.
+
+</details>
 
 ---
 

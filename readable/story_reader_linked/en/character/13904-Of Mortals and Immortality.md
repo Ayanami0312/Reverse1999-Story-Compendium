@@ -1,7 +1,7 @@
 # 13904 · Of Mortals and Immortality
 
 <!-- reading-navigation:start -->
-[Previous chapter：Of All Ripples, the Quietest](13918-Of%20All%20Ripples%2C%20the%20Quietest.md) · [Story index](../README.md) · [Next chapter：A Stranger to Memory Lane](37810-A%20Stranger%20to%20Memory%20Lane.md)
+[Previous chapter：Of All Ripples, the Quietest](13918-Of%20All%20Ripples%2C%20the%20Quietest.md) · [Story index](../README.md) · [Next chapter：To the Sky Once Young](14013-To%20the%20Sky%20Once%20Young.md)
 <!-- reading-navigation:end -->
 
 - Story units：`9`
@@ -730,12 +730,6 @@ As another bolt of lightning strikes the water, the seafaring Kymaions loudly si
 
 **Hedone:** Now, let it be me to loose the first arrow!
 
-***
-
-**GAMEPLAY**
-
-***
-
 Beach, Ephaistonos
 
 Bonfires burn, and fine wine spills and mingles with the sand.
@@ -977,12 +971,6 @@ Hedone draws her bowstring back into a full moon.
 **Hedone:** Ha!
 
 The arrow flies from the string.
-
-***
-
-**GAMEPLAY**
-
-***
 
 Shrieking and wailing, the sea monsters retreat. A gust of wind struggles its way in from the sea, billowing the ship's tattered sails.
 
@@ -1298,12 +1286,6 @@ The many-headed beast lets out a frenzied roar—its declaration of war.
 
 **Hedone:** Typhon ...
 
-***
-
-**GAMEPLAY**
-
-***
-
 **Eurus:** Watch out!
 
 **Eurus:** Ugh!
@@ -1567,12 +1549,6 @@ The rust-covered short sword sleeps behind the glass, long since worn past refle
 She roars the great beast's name and draws her bow with all her strength.
 
 **Hedone:** FACE MY WRATH!
-
-***
-
-**GAMEPLAY**
-
-***
 
 Deep Within the Volcano
 
@@ -2166,16 +2142,12 @@ Hedone pushes herself up and stretches her joints on the sofa.
 ## 1390409 · The Immortal Arrow
 
 <!-- reader-body:start -->
-***
-
-**GAMEPLAY ONLY**
-
-***
+> Gameplay only. This stage has no separate story text.
 <!-- reader-body:end -->
 
 
 ---
 
 <!-- reading-navigation:start -->
-[Previous chapter：Of All Ripples, the Quietest](13918-Of%20All%20Ripples%2C%20the%20Quietest.md) · [Story index](../README.md) · [Next chapter：A Stranger to Memory Lane](37810-A%20Stranger%20to%20Memory%20Lane.md)
+[Previous chapter：Of All Ripples, the Quietest](13918-Of%20All%20Ripples%2C%20the%20Quietest.md) · [Story index](../README.md) · [Next chapter：To the Sky Once Young](14013-To%20the%20Sky%20Once%20Young.md)
 <!-- reading-navigation:end -->

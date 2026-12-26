@@ -32,8 +32,6 @@ Pending Release
 
 ***
 
-***
-
 10:14
 
 Office, TV Station
@@ -50,13 +48,9 @@ Office, TV Station
 
 ***
 
-***
-
-The director holds a paper file nearly an inch thick, laying out in excruciating and desperate detail why Headonion deserves a spot as a feature show.
+The director holds a paper file nearly an inch thick, laying out in excruciating and desperate detail why Headonion deserves a spot as a feature program.
 
 **Director:** "Ms. ONiON, are you really that confident that people will care about this kind of thing?"
-
-***
 
 ***
 
@@ -98,7 +92,7 @@ The man's patience snaps. He slams the nearly one-inch-thick report down on the 
 
 **ONiON:** "If you're looking for something to hold water, there are better options. A glass tank, a ceramic bowl ..."
 
-**ONiON:** "Director, would you call that sarcasm?"
+**ONiON:** "Wait ... Director, were you being sarcastic?"
 
 **Director:** "Seems your social skills aren't totally hopeless after all."
 
@@ -111,8 +105,6 @@ The man's patience snaps. He slams the nearly one-inch-thick report down on the 
 11:47
 
 Manhattan, New York City
-
-***
 
 ***
 
@@ -132,8 +124,6 @@ Skyscrapers block out the glaring sunlight in sharp-cut shadows. Crowds of peopl
 
 ***
 
-***
-
 **Host:** "Hello, miss. Do you have a minute for an interview?"
 
 She turns to face the questioning voice, bringing all other thoughts in her head to a screeching halt.
@@ -149,8 +139,6 @@ A mic, a station badge, an impeccably tailored suit, and a smile that's polite b
 **Host:** "No need to be nervous, miss. We're just going to talk. That's all."
 
 **Host:** "Like, for instance, we're all dying to know why someone would wrap their head in newspaper."
-
-***
 
 ***
 
@@ -176,6 +164,15 @@ The host sighs.
 
 **Host:** "People don't care if there's some greater truth to unwrap. They just want to know why you're wearing that funny headgear."
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+The director holds a paper file nearly an inch thick, laying out in excruciating and desperate detail why Headonion deserves a spot as a feature show.
+
+**ONiON:** "Director, would you call that sarcasm?"
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -323,8 +320,6 @@ Pending Release
 
 ***
 
-***
-
 12:09
 
 Manhattan, New York City
@@ -367,11 +362,11 @@ The object flickers with strange, unearthly light.
 
 UFO
 
-Clue 1 - Unidentified Flying Object
+Lead 1 - Unidentified Flying Object
 
-**Fact**An unidentified flying object appears above Manhattan. The purpose of its visit, whether for body-snatching or Broadway, remains unknown.
+**Fact** An unidentified flying object appears above Manhattan. The purpose of its visit, whether for body-snatching or Broadway, remains unknown.
 
-**Hypothesis**Elusive Sky Thief seems to possess a supernatural means of evading photographic evidence, vanishing before any intrepid reporter might snap its picture.
+**Hypothesis** Elusive Sky Thief seems to possess a supernatural means of evading photographic evidence, vanishing before any intrepid reporter might snap its picture.
 
 In the distance, the unidentified object begins to tremble and then shrinks from view. It seems to be trying to get away.
 
@@ -382,8 +377,6 @@ But there isn't a moment to spare for cleaning up. She's already hailing a cab.
 16:32
 
 Finger Lakes Region, New York
-
-***
 
 ***
 
@@ -409,13 +402,11 @@ One, though, breaks from the herd to approach their unusual visitor.
 
 ***
 
-***
+Lead 2 - Holstein Cow
 
-Clue 2 - Holstein Cow
+**Fact** A special breed of cow set apart by their peculiar call, "DUU-DUU-BELL-BOO."
 
-**Fact**A special breed of cow set apart by their peculiar call, "DUU-DUU-BELL-BOO."
-
-**Hypothesis**These intriguing creatures are our unsung heroes against the extraterrestrial menace, bravely belching out gas to hide the planet from would-be invaders.
+**Hypothesis** These intriguing creatures are our unsung heroes against the extraterrestrial menace, bravely belching out gas to hide the planet from would-be invaders.
 
 **ONiON:** "...?!"
 
@@ -465,8 +456,6 @@ She fights to tilt her head upward and gasps.
 
 ***
 
-***
-
 A massive UFO hangs above her. Its hull is metallic, with blinding lights flickering along the edges.
 
 Not far off, a farmer shouts something.
@@ -474,8 +463,6 @@ Not far off, a farmer shouts something.
 **DUU-DUU-BELL-BOO:** "DUU-DUU-BELL-BOO."
 
 **DUU-DUU-BELL-BOO:** "DUU-DUU-BELL-BOO!"
-
-***
 
 ***
 
@@ -503,6 +490,15 @@ She had been too caught up in the excitement of the discovery.
 
 **ONiON:** "Nice going, onion-for-brains."
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+Clue 1 - Unidentified Flying Object
+
+Clue 2 - Holstein Cow
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -684,8 +680,6 @@ Pending Release
 
 ***
 
-***
-
 17:02
 
 Finger Lakes Region, New York
@@ -728,11 +722,11 @@ The farmer stares down at the cash in her hands and offers a small nod.
 
 Crop Circle Farmer's Testimony
 
-Clue 3 - Farmer's Testimony
+Lead 3 - Farmer's Testimony
 
-**Fact**The UFO is apparently a frequent upstate tourist in the Finger Lakes region. A local farmer proclaims that these alien visitors are untidy cattle rustlers. For the sake of your herd, watch the skies!
+**Fact** The UFO is apparently a frequent upstate tourist in the Finger Lakes region. A local farmer proclaims that these alien visitors are untidy cattle rustlers. For the sake of your herd, watch the skies!
 
-**Hypothesis**This isn't the first time the UFO's shown up. It keeps leaving strange codes in the fields, and no one's cracked what they mean.
+**Hypothesis** This isn't the first time the UFO's shown up. It keeps leaving strange codes in the fields, and no one's cracked what they mean.
 
 **ONiON:** "Wonderful, so ..."
 
@@ -764,8 +758,6 @@ The floundering Foundation member composes himself, snaps his fingers, and an ar
 
 ***
 
-***
-
 **ONiON:** —!
 
 **ONiON:** "Argh! You ruined my feature! That was the Spiral Code in the field."
@@ -774,7 +766,7 @@ The floundering Foundation member composes himself, snaps his fingers, and an ar
 
 The staff member ignores ONiON's protests, addressing his promise to the farmer instead.
 
-**Bob:** "I apologize, but I don't have any arcane incantation that could bring her back to you. Nonetheless, the Foundation is offering to reimburse you for your loss."
+**Bob:** "I'm afraid bringing her back simply isn't in my power. Nonetheless, the Foundation is offering to compensate you for your loss."
 
 The farmer's chilly disposition thaws a little at the offer of compensation.
 
@@ -826,17 +818,15 @@ She breathes out, realizing at this point just how long she had been ranting.
 
 The Foundation Staff Member Cleans Up
 
-Clue 4 - Cleanup
+Lead 4 - Cleanup
 
-**Fact**As always, the Foundation takes responsibility for these arcane cases. They cover the losses and repair the wheat field.
+**Fact** As always, the Foundation takes responsibility for these arcane cases. They cover the losses and repair the wheat field.
 
-**Hypothesis**To bury the truth, the Foundation rewrites what people believe, even in broad daylight and in front of witnesses.
+**Hypothesis** To bury the truth, the Foundation rewrites what people believe, even in broad daylight and in front of witnesses.
 
 22:17
 
 Foundation New York Branch
-
-***
 
 ***
 
@@ -854,6 +844,17 @@ A hiring notice on the bulletin board catches her eye.
 
 **ONiON:** "A perfect opportunity! What better place for an investigative journalist to gather leads than from the inside?"
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+Clue 3 - Farmer's Testimony
+
+**Bob:** "I apologize, but I don't have any arcane incantation that could bring her back to you. Nonetheless, the Foundation is offering to reimburse you for your loss."
+
+Clue 4 - Cleanup
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -1033,8 +1034,6 @@ Pending Release
 
 ***
 
-***
-
 09:21
 
 Foundation New York Branch
@@ -1075,15 +1074,11 @@ No one gives her a second look. Strange new faces are part and parcel with worki
 
 ***
 
-***
-
 **ONiON:** "Where to now?"
 
 > **Choice 1：** An argument spills out from a nearby office.
 
 ONiON heads toward the sound.
-
-***
 
 ***
 
@@ -1101,11 +1096,11 @@ ONiON heads toward the sound.
 
 Arguments in the Office
 
-Clue 5 - The Crack in the Foundation
+Lead 5 - The Crack in the Foundation
 
-**Fact**St. Pavlov Foundation hires with precision and rigor, making sure every staff member can put their expertise to full use and maximize productivity.
+**Fact** St. Pavlov Foundation hires with precision and rigor, making sure every staff member can put their expertise to full use and maximize productivity.
 
-**Hypothesis**Internally, the Foundation runs on high-pressure standards. Blurred lines of authority, brutal overtime, and constant conflict between departments are all common. Some staff members are planning a strike.
+**Hypothesis** Internally, the Foundation runs on high-pressure standards. Blurred lines of authority, brutal overtime, and constant conflict between departments are all common. Some staff members are planning a strike.
 
 There's no more sound. ONiON leaves.
 
@@ -1114,8 +1109,6 @@ There's no more sound. ONiON leaves.
 ONiON creeps closer to the sound.
 
 **Madam:** "They still haven't found the missing SPDM student?"
-
-***
 
 ***
 
@@ -1129,19 +1122,17 @@ Her voice is tight with worry.
 
 Missing Student
 
-Clue 6 - Missing Student
+Lead 6 - Missing Student
 
-**Fact**A student has gone missing from the SPDM, possibly linked to the school's high-pressure policies. The Foundation is apparently taking action.
+**Fact** A student has gone missing from the SPDM, possibly linked to the school's high-pressure policies. The Foundation is apparently taking action.
 
-**Hypothesis**The Foundation has gotten involved in the SPDM's missing student case, but things appear to have spun out of control.
+**Hypothesis** The Foundation has gotten involved in the SPDM's missing student case, but things appear to have spun out of control.
 
 The woman seems to sense something suddenly. She glances toward where ONiON is hiding and leaves.
 
-> **Choice 3：** A stray notebook lies abandoned by the roadside.
+> **Choice 3：** A notebook lies abandoned by the roadside.
 
 It's a notebook with a sheepskin cover, the words Student Handbook written across it.
-
-***
 
 ***
 
@@ -1155,16 +1146,31 @@ She opens it.
 
 Student Handbook
 
-Clue 7 - Student Handbook
+Lead 7 - Student Handbook
 
-**Fact**The SPDM is a school built to educate arcanists and meant to serve human society.
+**Fact** The SPDM is a school built to educate arcanists and meant to serve human society.
 
-**Hypothesis**The SPDM isn't a school. It's a prison. It reshapes its students through particular methods until they willingly accept a fate that ends in inevitable sacrifice for their cause.
+**Hypothesis** The SPDM isn't a school. It's a prison. It reshapes its students through particular methods until they willingly accept a fate that ends in inevitable sacrifice for their so-called cause.
 
 Footsteps echo faintly in the distance. It's not safe to linger here any longer.
 
 ONiON slips sideways into an employee lounge.
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+Clue 5 - The Crack in the Foundation
+
+Clue 6 - Missing Student
+
+> **Choice 3：** A stray notebook lies abandoned by the roadside.
+
+Clue 7 - Student Handbook
+
+**Hypothesis** The SPDM isn't a school. It's a prison. It reshapes its students through particular methods until they willingly accept a fate that ends in inevitable sacrifice for their cause.
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -1296,8 +1302,6 @@ Pending Release
 
 ***
 
-***
-
 10:48
 
 Foundation New York Branch
@@ -1331,8 +1335,6 @@ The white-haired child watches her without a word. The mechanical device embedde
 The Foundation, the child, the school, the news story—all the threads connect in her mind, forming the outline of the whole picture.
 
 **ONiON:** "You ... You're that student from the SPDM?"
-
-***
 
 ***
 
@@ -1392,11 +1394,11 @@ He raises his hand and points toward the pond in front of them.
 
 White-Haired Student's Testimony
 
-Clue 8 - Student's Testimony
+Lead 8 - Student's Testimony
 
-**Fact**SPDM students stay busy, but they carve out a little time for hobbies. To them, life feels orderly and safe.
+**Fact** SPDM students stay busy, but they carve out a little time for hobbies. To them, life feels orderly and safe.
 
-**Hypothesis**SPDM students are still young and defenseless, yet the Foundation forces them to do so much every day.
+**Hypothesis** SPDM students are still young and defenseless, yet the Foundation forces them to do so much every day.
 
 ONiON searches for a response to this absurdly well-spoken child.
 
@@ -1488,6 +1490,13 @@ The bobber twitches, and the president lifts the rod again. He sighs at the empt
 
 **President:** "I'm beginning to miss the south bank of the Thames."
 <!-- reader-body:end -->
+
+<details>
+<summary>Earlier wording · Global 3.9 reader</summary>
+
+Clue 8 - Student's Testimony
+
+</details>
 
 <details>
 <summary>Client transcript</summary>
@@ -1695,8 +1704,6 @@ Pending Release
 
 ***
 
-***
-
 13:16
 
 ONiON's Home
@@ -1730,8 +1737,6 @@ The sound cuts off her train of thought.
 14:23
 
 Office, TV Station
-
-***
 
 ***
 
@@ -1807,6 +1812,36 @@ ONiON grips it and gives him a firm and confident shake.
 
 **ONiON:** "The pleasure's all mine, sir. I promise you, we'll have Headonion at the top of the ratings in no time!"
 <!-- reader-body:end -->
+
+<details>
+<summary>Headlines</summary>
+
+- *Is Your Home Its Next Destination? Full Analysis on the UFO's Flight Path*
+
+- *The Truth They Covered Up! One Field Mission Ignites the Foundation's Dark Secrets*
+
+- *Warning! Memory Loss Cases Are on the Rise! Is the Foundation a Guardian or an Accomplice?*
+
+- *Uncovering the Cattle Industry: A Planet-Scale Defense Strategy Built on Gastrointestinal Methane*
+
+</details>
+
+<details>
+<summary>Reviews</summary>
+
+#### STRANGE NEWS
+
+**Assessment**  This is the story worth writing: the truth laid bare. Even if it gets treated as a joke in the entertainment section, someone will understand what's really behind it. Someone always does.
+
+#### EXCLUSIVE NEWS
+
+**Assessment**  The forward-thinking pitch has proven itself. Those stunning sightings have knocked tabloid gossip out of the conversation entirely. This show is headed for success.
+
+#### BREAKING NEWS
+
+**Assessment**  It hooks you with an irresistible story, then digs down to the thought-provoking truth. Undeniably great journalism. Proof of one journalist standing on their own. No, the new gold standard for the entire industry!
+
+</details>
 
 <details>
 <summary>Client transcript</summary>

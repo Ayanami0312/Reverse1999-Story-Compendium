@@ -235,12 +235,6 @@ She picks up a wooden chair to fend them off.
 
 **Guard I:** On it!
 
-***
-
-COMBAT:
-
-***
-
 **???:** \*wails\*
 
 The critters flee in a panic.
@@ -414,12 +408,6 @@ Rugged antlers aim squarely at the researcher.
 The creature's nose puffs with each aggravated breath.
 
 **Windsong:** Fine.
-
-***
-
-COMBAT:
-
-***
 
 **Windsong:** Природа это числа и черты.
 
@@ -1111,12 +1099,6 @@ Crimson eyes set in a furry head observe them with curiosity.
 
 The older boy opens his trembling arms defensively.
 
-***
-
-COMBAT:
-
-***
-
 Children's Square, Rayashki
 
 A mound of sunflower seeds is presented on a pair of tender hands.
@@ -1264,12 +1246,6 @@ The defense team moves swiftly and without hesitation.
 **Evgeni:** Get rid of them.
 
 **Guard I:** As you command, comrade!
-
-***
-
-COMBAT:
-
-***
 
 Sprays of bullets and bursts of flame disrupt the water's surface, following the Qiqirns as they dive in, one after another.
 
@@ -1848,12 +1824,6 @@ She pulls out the scanner, its gears whining as ley lines flood forth.
 With a swift kick, she sends the grinning critter tumbling.
 
 **Windsong:** Kids, get behind me!
-
-***
-
-COMBAT:
-
-***
 
 The undeterred Kikituks close in on the narrow ledge.
 
@@ -2487,12 +2457,6 @@ They bare their teeth and claws in a rhythmic way, like a primitive pre-feeding 
 
 The Kikituks can no longer contain themselves and pounce towards Windsong.
 
-***
-
-COMBAT:
-
-***
-
 Windsong sits slumped on the ground, gasping for air.
 
 Their fury has not yet abated; the creatures hold their ground.
@@ -2874,12 +2838,6 @@ She climbs over the wall of confused soldiers and charges forward.
 **Zeno Soldier:** Miste- ... Mister Bertolt.
 
 **Zeno Soldier:** We can't hold them any longer!
-
-***
-
-COMBAT:
-
-***
 
 Their conflict ceases.
 
@@ -3623,12 +3581,6 @@ Evgeni instinctively positions himself in front of everyone.
 
 They roll up their sleeves, pressing forward confidently.
 
-***
-
-COMBAT:
-
-***
-
 **Knut:** Phew! That was one powerful blow. Hahahahaha!
 
 The square is now pocked by groups of disheveled workers, resting after their rigorous exertion.
@@ -3843,12 +3795,6 @@ They shadow every move, intent on repelling their intruders.
 
 **Kikituk:** \*roars\*
 
-***
-
-COMBAT:
-
-***
-
 \*zap\*
 
 **The Other Resident:** Ah!
@@ -3911,6 +3857,17 @@ He says nothing else, then turns to leave without looking back.
 > **Description：** The story begins with a melody that echoes through the airspace of the workshop, signaling the beginning of a new day.
 
 > **Action：** Lend a Hand
+
+<details>
+<summary>Dispatch · Workshop Area</summary>
+
+The sound of waves can be heard in the distance as workers navigate the orderly rows of cargo crates, convinced that hard work is the key to success.
+
+Dispatch 2 partners with search skills to speed up the process.
+
+Working
+
+</details>
 
 Thanks to your help, everyone is one step closer to achieving their goal and transitioning into a town life.
 
@@ -4459,12 +4416,6 @@ More "weapons" are raised, clanging together as they begin their battle march.
 **Vila:** So long as we still have hope.
 
 Voices ring out one after another as they reach the end of their march.
-
-***
-
-COMBAT:
-
-***
 
 Damn it ... This thing is huge.
 
@@ -5127,6 +5078,17 @@ Knut: Here. This is all of it.
 
 > **Action：** Lend a Hand
 
+<details>
+<summary>Dispatch · School</summary>
+
+Keeping an eye on the children is no easy task, as evidenced by the graffiti on the walls and scratches on the desks. In one corner, a simple sunflower has been etched onto a desk.
+
+Dispatch 2 partners with teaching experience to speed up the process.
+
+Working
+
+</details>
+
 Thanks to your help, everyone is one step closer to achieving their goal and transitioning into a town life.
 
 
@@ -5174,7 +5136,7 @@ Raisa: Whether it is Comrade Vila or ... Comrade Evgeni, I trust in their abilit
 Raisa: Rayashki will always be here, steadfast and unwavering.
 
 
-### Trail · Town Square \<nobr\>Meet-Up\</nobr\>
+### Trail · Town Square Meet-Up
 
 - Element：`1811605`
 
@@ -5902,6 +5864,17 @@ Miners' Code and Appendix
 
 > **Action：** Lend a Hand
 
+<details>
+<summary>Dispatch · Production Factory</summary>
+
+The frame, made from these small but sturdy pieces, is virtually unbreakable. One person may not be able to accomplish what is needed, but with many hands working together, anything is possible.
+
+Dispatch 2 partners skilled in craftsmanship to speed up the process.
+
+Working
+
+</details>
+
 Everything is going smoothly, but it never hurts to be careful.
 
 
@@ -6073,6 +6046,17 @@ Vila: Welcome home, Comrade Ulyana!
 
 > **Action：** Lend a Hand
 
+<details>
+<summary>Dispatch · Laborer's Canteen</summary>
+
+Will everyone join in the celebration? Did we remember to invite the sea swallows, the sunflowers, and the snowy field critters?
+
+Dispatch 2 partners skilled in planning to speed up the process.
+
+Preparing
+
+</details>
+
 Now that all the important tasks have been completed, it's time to celebrate.
 
 
@@ -6144,6 +6128,17 @@ The children have triumphantly gathered a pile of precious twigs.
 
 > **Action：** Provide help
 
+<details>
+<summary>Dispatch · Abandoned Mines</summary>
+
+As bright as the sun and pure as freshly fallen snow, it was lovingly placed on the snowman's chest by tiny hands. In this lonely and barren terrain, let us find comfort in each other's embrace.
+
+Dispatch 1 partner familiar with the environment to speed up the process.
+
+Searching
+
+</details>
+
 This is the result of your combined efforts. Now, the snowman can proudly display buttons made of precious ore.
 
 
@@ -6191,6 +6186,17 @@ It was unanimous: a larger venue was needed for this lecture.
 > **Description：** The best way to solve local problems is to consult with the locals. The most direct approach is to go door to door.
 
 > **Action：** Knock on Doors
+
+<details>
+<summary>Dispatch · Dormitory</summary>
+
+There are plenty of swindlers, but there are also those who are the real deal. Rayashki attracts more visitors than one might think. Don't worry, we won't be the only ones coming to this place.
+
+Dispatch 2 partners skilled in communication to speed up the process.
+
+Investigating
+
+</details>
 
 The next step is to sift through the information, a task best left to the experienced scholars.
 

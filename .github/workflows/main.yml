@@ -1,1 +1,29 @@
+# main 保持和上游一致；每次同步后，把统一格式的阅读版发布到 unified 分支，应用从那里取剧情。
+name: 统一剧情格式
 
+on:
+  push:
+    branches: [main]
+    paths: ['readable/**', '.github/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: unified
+
+jobs:
+  unify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          sparse-checkout: |
+            .github
+            readable
+      - name: 转换并核对
+        run: node .github/scripts/unify.mjs .
+      - name: 发布到 unified 分支
+        run: bash .github/scripts/publish.sh
